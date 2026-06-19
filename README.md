@@ -9,8 +9,6 @@ Visualización en Tiempo Real (Read): Interfaz gráfica que muestra el listado c
 
 Gestión de Estados (Update): Capacidad para seleccionar un ticket específico y transicionar su estado ("abierto", "en proceso", "cerrado"), registrando la estampa de tiempo (timestamp) de finalización.
 
-Eliminación de Registros (Delete): Borrado seguro de registros en la base de datos con validación previa (sistema de confirmación tipo "VAR" para evitar eliminaciones accidentales).
-
 - Arquitectura y Tecnologías
 Este proyecto fue construido aplicando los fundamentos de la Programación Orientada a Objetos (POO). Toda la aplicación está encapsulada en una clase principal (AppNeveras), donde la ventana funciona como el objeto base y los elementos de la interfaz son sus atributos, manteniendo el código limpio y modular.
 
